@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Büşra Bektaş — Mimar</title>
+<meta name="description" content="Büşra Bektaş — mimar. Konut, kamusal ve uygulama projeleri; sürdürülebilir tasarım odaklı portfolyo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Büşra Bektaş — Mimar">
+<meta property="og:description" content="Konut, kamusal ve uygulama projeleri; sürdürülebilir tasarım odaklı mimarlık portfolyosu.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23141414%27/%3E%3Ctext x=%276%27 y=%2744%27 font-family=%27Arial,sans-serif%27 font-weight=%27700%27 font-size=%2732%27 fill=%27%23fff%27%3EBB%3C/text%3E%3Crect x=%2750%27 y=%2738%27 width=%276%27 height=%276%27 fill=%27%23c4553f%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff; --paper-2:#f4f4f4; --ink:#141414; --ink-2:#555555; --ink-3:#8a8a8a;
+  --line:#e3e3e3; --accent:#9a3a2c;
+  --sans:'Manrope',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --pad:clamp(20px,5vw,72px); --max:1320px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-weight:300;font-size:12px;letter-spacing:.02em;color:var(--ink-2)}
+.tri::before{content:"";display:inline-block;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:7px solid currentColor;margin-right:8px;vertical-align:1px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:inline-flex;align-items:baseline;gap:10px;font-size:15px}
+.mark{font-weight:700;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.mark i{font-style:normal;color:var(--accent)}
+.logo .mark{font-size:22px;font-weight:700;color:var(--ink)}
+.logo span{font-weight:300;color:var(--ink-2)}
+.hero-mark{display:block;font-size:clamp(120px,24vw,340px);margin-left:-.04em}
+.hero .name{font-weight:200;font-size:clamp(30px,4vw,56px);letter-spacing:-.02em;line-height:1.1;margin-top:clamp(8px,1.5vw,18px)}
+.big-mark{display:block;font-size:clamp(120px,30vw,420px);color:var(--paper);margin-top:clamp(64px,9vw,120px);line-height:.8;margin-left:-.04em}
+.contact .mark i{color:#c4553f}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{font-family:var(--mono);font-size:12px;color:var(--ink-2);transition:color .2s}
+.nav ul a:hover{color:var(--ink)}
+.menu-btn{display:none;font-family:var(--mono);font-size:12px}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  .nav ul{position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);display:none}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:16px var(--pad);border-top:1px solid var(--line);font-size:13px}
+}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(48px,9vh,110px)}
+.hero h1{margin:0}
+.hero .role{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:18px;border-top:1px solid var(--line)}
+.hero .lead{max-width:560px;margin-top:34px;font-size:clamp(16px,1.4vw,19px);color:var(--ink-2)}
+.scroll-cue{position:absolute;right:max(var(--pad),calc((100% - var(--max))/2 + var(--pad)));bottom:clamp(48px,9vh,110px)}
+@media (max-width:760px){.scroll-cue{display:none}}
+.hero .wrap{z-index:1}
+
+/* sections */
+section.block{padding:clamp(80px,12vw,150px) 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:baseline;margin-bottom:clamp(40px,6vw,72px)}
+.sec-head h2{font-weight:200;font-size:clamp(34px,4.6vw,60px);letter-spacing:-.02em;line-height:1.05}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr;gap:8px}}
+
+/* project index */
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.6vw,24px)}
+@media (max-width:1000px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+.pcard{display:block;cursor:pointer}
+.pcard .no{display:block;margin-bottom:12px}
+.pcard .frame{position:relative;aspect-ratio:5/11;overflow:hidden;background:#fff}
+.pcard .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease,transform 1.2s ease}
+.pcard .frame .r{opacity:0;transform:scale(1.04)}
+.pcard:hover .frame .r,.pcard:focus-visible .frame .r{opacity:1;transform:scale(1)}
+.pcard h3{margin-top:16px;font-weight:300;font-size:clamp(17px,1.5vw,21px);letter-spacing:-.01em;line-height:1.2}
+.pcard h3 small{font-size:.72em;font-weight:200}
+.pcard p{font-size:14px;color:var(--ink-2)}
+.pcard .meta{margin-top:6px;display:block}
+.hint{margin-top:28px;color:var(--ink-3)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(32px,6vw,96px)}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+.portrait{filter:grayscale(1);width:100%;max-width:340px;aspect-ratio:300/364;object-fit:cover}
+.quote{font-weight:200;font-size:clamp(22px,2.4vw,32px);line-height:1.35;letter-spacing:-.01em;max-width:820px}
+.focus{margin-top:22px;color:var(--accent)}
+.cv{display:grid;grid-template-columns:1fr 1fr;gap:48px 56px;margin-top:64px}
+@media (max-width:860px){.cv{grid-template-columns:1fr}}
+.cv h4{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--ink-2);padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.row{padding:16px 0;border-bottom:1px solid var(--line)}
+.row .t{font-weight:400;font-size:16px}
+.row .d{font-size:14px;color:var(--ink-2);margin-top:2px}
+.row .y{display:block;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
+.chips span{font-family:var(--mono);font-size:12px;border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+
+/* AI */
+.ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,20px)}
+@media (max-width:760px){.ai-grid{grid-template-columns:repeat(2,1fr)}}
+.ai-grid figure{cursor:zoom-in}
+.ai-grid img{aspect-ratio:530/940;object-fit:cover;width:100%}
+.ai-note{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:40px;align-items:end}
+@media (max-width:760px){.ai-note{grid-template-columns:1fr}}
+.ai-note blockquote{font-weight:200;font-size:clamp(20px,2vw,26px);line-height:1.35}
+
+/* content / social */
+.social{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,96px)}
+@media (max-width:860px){.social{grid-template-columns:1fr}}
+.social .intro{font-size:clamp(17px,1.5vw,20px);color:var(--ink-2)}
+.topics .row{display:grid;grid-template-columns:40px 1fr;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;border:1px solid var(--ink);padding:12px 20px;font-family:var(--mono);font-size:12px;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+
+.feat{margin-top:clamp(56px,7vw,96px)}
+.feat h4{font-weight:400;padding-bottom:12px;border-bottom:1px solid var(--ink)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.feat-grid{grid-template-columns:1fr}}
+.feat-grid a{display:flex;flex-direction:column;gap:10px;padding:24px 24px 24px 0;border-bottom:1px solid var(--line);min-height:170px}
+.feat-grid a+a{padding-left:24px;border-left:1px solid var(--line)}
+@media (max-width:760px){.feat-grid a+a{padding-left:0;border-left:0}.feat-grid a{min-height:0}}
+.feat-grid b{font-weight:200;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.01em;line-height:1.15;transition:color .2s}
+.feat-grid .go{margin-top:auto}
+.feat-grid a:hover b{color:var(--accent)}
+/* contact */
+.contact{background:var(--ink);color:var(--paper);border-top:0}
+.contact .mono{color:#b9b6ae}
+.contact h2{font-weight:200;font-size:clamp(44px,8vw,120px);letter-spacing:-.035em;line-height:1}
+.contact .lines{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:760px){.contact .lines{grid-template-columns:1fr}}
+.contact .lines div{border-top:1px solid #4a4843;padding-top:14px}
+.contact .lines a,.contact .lines span.v{display:block;font-size:clamp(16px,1.5vw,20px);margin-top:6px;word-break:break-word}
+.contact .lines a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+footer{background:var(--ink);color:#8e8b84;border-top:1px solid #33322e}
+footer .wrap{display:flex;justify-content:space-between;padding-top:22px;padding-bottom:22px;gap:16px;flex-wrap:wrap}
+
+/* project view */
+#project{display:none;padding-top:68px}
+body.pview #home{display:none}
+body.pview #project{display:block}
+.p-hero{width:100%;height:min(78vh,860px);object-fit:cover;background:var(--paper-2)}
+.p-top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);padding:clamp(48px,7vw,96px) 0}
+@media (max-width:860px){.p-top{grid-template-columns:1fr}}
+.p-top h1{font-weight:200;font-size:clamp(44px,7vw,96px);letter-spacing:-.03em;line-height:1}
+.p-top h1 small{font-size:.5em}
+.p-top .sub{font-weight:200;font-style:italic;font-size:clamp(18px,1.8vw,24px);color:var(--ink-2);margin-top:6px}
+.p-top .desc{font-size:17px;color:var(--ink-2);margin-top:32px;max-width:620px}
+.kunye{align-self:end}
+.kunye .k{display:grid;grid-template-columns:130px 1fr;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kunye .k:first-child{border-top:1px solid var(--ink)}
+.kunye .k span:first-child{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:2px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,1.4vw,20px)}
+.gal figure{cursor:zoom-in;background:var(--paper-2);overflow:hidden}
+.gal figure.wide{grid-column:1/-1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.gal figure:hover img{transform:scale(1.02)}
+@media (max-width:620px){.gal{grid-template-columns:1fr}}
+.plates-h{display:flex;justify-content:space-between;align-items:baseline;margin:clamp(64px,8vw,110px) 0 24px;border-bottom:1px solid var(--ink);padding-bottom:12px}
+.plates-h h3{font-weight:300;font-size:22px}
+.plates{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,20px)}
+@media (max-width:860px){.plates{grid-template-columns:repeat(2,1fr)}}
+.plates figure{cursor:zoom-in;background:#fff;border:1px solid var(--line);transition:transform .3s}
+.plates figure:hover{transform:translateY(-4px)}
+.plates img{aspect-ratio:1075/1521;object-fit:cover;width:100%}
+.p-nav{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:clamp(72px,9vw,120px)}
+.p-nav a{padding:36px 0;display:block}
+.p-nav a:last-child{text-align:right;border-left:1px solid var(--line);padding-left:24px}
+.p-nav a:first-child{padding-right:24px}
+.p-nav b{display:block;font-weight:200;font-size:clamp(22px,3vw,40px);letter-spacing:-.02em;margin-top:6px;transition:color .2s}
+.p-nav a:hover b{color:var(--accent)}
+.back{display:inline-block;margin:28px 0 0}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(20,20,18,.96);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb .cap{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#b9b6ae}
+.lb button{position:absolute;color:#e9e7e1;font-family:var(--mono);font-size:13px;padding:14px 18px}
+.lb .x{top:10px;right:10px}.lb .pv{left:6px;top:50%;transform:translateY(-50%);font-size:24px}.lb .nx{right:6px;top:50%;transform:translateY(-50%);font-size:24px}
+.lb button:hover{color:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="logo" href="#top" data-home aria-label="Büşra Bektaş — ana sayfa"><span class="mark">BB<i>.</i></span><span>Büşra Bektaş</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+      <li><a href="#projeler" data-home>Projeler</a></li>
+      <li><a href="#hakkimda" data-home>Hakkımda</a></li>
+      <li><a href="#icerik" data-home>İçerik</a></li>
+      <li><a href="#iletisim" data-home>İletişim</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="mono tri">Portfolyo · 2026</p>
+      <h1><span class="mark hero-mark" aria-hidden="true">BB<i>.</i></span><span class="name">Büşra Bektaş</span></h1>
+      <div class="role">
+        <span class="mono">Mimar</span>
+        <span class="mono">Sürdürülebilir tasarım odaklı</span>
+        <span class="mono">Trakya Üniversitesi Mimarlık · 2026</span>
+      </div>
+      <p class="lead">Mekânları işlev ve estetik çerçevesinde yeniden yorumluyor, fikirleri somut ve sürdürülebilir projelere dönüştürüyorum.</p>
+    </div>
+    <a href="#projeler" class="mono scroll-cue tri" data-home>Projeler</a>
+  </section>
+
+  <section class="block" id="projeler">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="mono">01 — 05</span><h2>Projeler</h2></div>
+      <div class="pgrid" id="pgrid"></div>
+      <p class="mono hint">Eskizin üzerine gelin, proje görünsün. Ayrıntı için projeye tıklayın.</p>
+    </div>
+  </section>
+
+  <section class="block" id="hakkimda">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="mono">Profil</span><h2>Hakkımda</h2></div>
+      <div class="about">
+        <img class="portrait reveal" src="img/portrait.jpg" alt="Büşra Bektaş portresi" loading="lazy">
+        <div>
+          <p class="quote reveal">“Mimarlık ve tasarım tutkusu ile mekânları işlev ve estetik çerçevede yeniden yorumlamayı seven bir mimarım. Yaratıcı çözümler üretirken detaylara önem veriyor, fikirleri somut ve sürdürülebilir projelere dönüştürmeyi amaçlıyorum.”</p>
+          <p class="mono focus tri">Hedef: sürdürülebilir / yeşil bina tasarımında uzmanlaşmak</p>
+
+          <div class="cv">
+            <div class="reveal">
+              <h4>Deneyim</h4>
+              <div class="row"><span class="mono y">2025 Eyl — 2026 Eyl</span><div class="t">Pekcan Restorasyon · Edirne — Saha Şefi</div><div class="d">Sokak Sağlıklaştırma Projesi kapsamında saha uygulamalarının ve imalatların günlük takibi, metraj ve keşif hesapları, ekip ve iş programı koordinasyonu, imalat ve malzeme kontrolleri.</div></div>
+              <div class="row"><span class="mono y">2025 Tem — Ağu</span><div class="t">Collective Operations Limited · Kaplankaya — Stajyer</div><div class="d">Mimari ve iç mimari proje süreçlerine destek; teknik çizim, proje geliştirme, 3D modelleme ve sunum çalışmaları.</div></div>
+              <div class="row"><span class="mono y">2023 Tem — Ağu</span><div class="t">Yakamoz İnşaat · Didim — Stajyer</div><div class="d">5 bloklu konut projesinde saha uygulamalarının takibi, imalat kontrolleri ve şantiye süreçleri.</div></div>
+              <div class="row"><span class="mono y">2022 Eyl — Eki</span><div class="t">SİSEV Vakfı Projesi · Edirne — Stajyer</div><div class="d">Ankara Üniversitesi Mimar Sinan heykeli peyzaj tasarımı.</div></div>
+            </div>
+            <div class="reveal">
+              <h4>Eğitim</h4>
+              <div class="row"><span class="mono y">2021 — 2026</span><div class="t">Trakya Üniversitesi</div><div class="d">Mimarlık Bölümü</div></div>
+              <div class="row"><span class="mono y">2023 — devam</span><div class="t">Anadolu Üniversitesi</div><div class="d">Bilgisayar Programcılığı</div></div>
+              <h4 style="margin-top:40px">Ödül, sertifika ve çalıştaylar</h4>
+              <div class="row"><div class="t">Trakya Üniversitesi Yarışması — 2.lik ödülü</div><div class="d">Ekip çalışması</div></div>
+              <div class="row"><div class="t">Smooth Academy eğitim sertifikası</div><div class="d">AutoCAD · Revit · 3ds Max · Photoshop · Corona Render</div></div>
+              <div class="row"><div class="t">Tarihi Kent İşlev Çalıştayı</div><div class="d">Trakya Üniversitesi</div></div>
+              <div class="row"><div class="t">Platformlar ve ağlar</div><div class="d">Archify · Arayüz Mimarlık Topluluğu · Mimarispace</div></div>
+            </div>
+            <div class="reveal">
+              <h4>Yazılımlar</h4>
+              <div class="chips"><span>AutoCAD</span><span>Revit</span><span>SketchUp</span><span>3ds Max</span><span>Lumion</span><span>Enscape</span><span>D5 Render</span><span>Corona</span><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Leonardo AI</span></div>
+            </div>
+            <div class="reveal">
+              <h4>Diller</h4>
+              <div class="row"><div class="t">Türkçe</div><div class="d">Ana dil</div></div>
+              <div class="row"><div class="t">İngilizce</div><div class="d">Orta seviye</div></div>
+              <p class="mono" style="margin-top:18px">Referanslar talep üzerine paylaşılır.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="gorsellestirme">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="mono">Ekler</span><h2>AI ile görselleştirme</h2></div>
+      <div class="ai-note reveal">
+        <p class="mono">Görseller AI destekli olarak üretildi; renk, kompozisyon ve detaylar Photoshop'ta proje konseptine göre düzenlendi.</p>
+        <blockquote>“Yapay zekâ sadece bir araçtır; yaratıcılık her zaman insandadır.”</blockquote>
+      </div>
+      <div class="ai-grid" id="aigrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="icerik">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="mono">Instagram · @busrabektss</span><h2>İçerik üretimi</h2></div>
+      <div class="social">
+        <div class="reveal">
+          <p class="intro">Mimarlığı şantiyeden ofise, gündelik hayatın diliyle anlatan kısa videolar üretiyorum. Teknik bilgiyi, öğrencilere yönelik notları ve mesleğin mizahi yanını bir arada paylaşıyorum.</p>
+          <a class="btn" href="https://www.instagram.com/busrabektss/" target="_blank" rel="noopener">Instagram'da izle ↗</a>
+        </div>
+        <div class="topics reveal">
+          <h4 class="mono" style="padding-bottom:12px;border-bottom:1px solid var(--ink)">İçerik başlıkları</h4>
+          <div class="row"><span class="mono">01</span><div><div class="t">Şantiye 101</div><div class="d">Sahadan teknik notlar: kolonlar, etriyeler, projeyle uygulama arasındaki farklar.</div></div></div>
+          <div class="row"><span class="mono">02</span><div><div class="t">Mimarlık öğrencilerine</div><div class="d">Neufert, ölçüler ve kullanım standartları üzerine pratik bilgiler.</div></div></div>
+          <div class="row"><span class="mono">03</span><div><div class="t">Mekân ve ışık</div><div class="d">Gün ışığı, zaman algısı ve mekânın insan üzerindeki etkisi.</div></div></div>
+          <div class="row"><span class="mono">04</span><div><div class="t">Mimarın gündelik hali</div><div class="d">Ofis, müşteri ilişkileri ve yeni mezun olmak; mesleğin mizahi yanı.</div></div></div>
+          <div class="row"><span class="mono">05</span><div><div class="t">İş birlikleri</div><div class="d">Mimarlık ve çalışma alanlarıyla ilgili markalarla ortak içerikler.</div></div></div>
+        </div>
+      </div>
+      <div class="feat reveal">
+        <h4 class="mono">Öne çıkan paylaşımlar</h4>
+        <div class="feat-grid">
+          <a href="https://www.instagram.com/busrabektss/" target="_blank" rel="noopener"><span class="mono">Şantiye 101</span><b>Kolonlar ve etriyeler</b><span class="mono go">İzle ↗</span></a>
+          <a href="https://www.instagram.com/busrabektss/" target="_blank" rel="noopener"><span class="mono">Mimarlık öğrencilerine</span><b>Neufert</b><span class="mono go">İzle ↗</span></a>
+          <a href="https://www.instagram.com/busrabektss/" target="_blank" rel="noopener"><span class="mono">Mekân ve ışık</span><b>Zaman algısı</b><span class="mono go">İzle ↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="iletisim">
+    <div class="wrap">
+      <p class="mono tri">İletişim</p>
+      <h2 style="margin-top:18px">Birlikte<br>üretelim.</h2>
+      <div class="lines">
+        <div><span class="mono">E-posta</span><a href="mailto:bb.busrabektas@gmail.com">bb.busrabektas@gmail.com</a></div>
+        <div><span class="mono">Telefon</span><a href="tel:+905445406691">+90 544 540 66 91</a></div>
+        <div><span class="mono">Instagram</span><a href="https://www.instagram.com/busrabektss/" target="_blank" rel="noopener">@busrabektss</a></div>
+      </div>
+      <span class="mark big-mark" aria-hidden="true">BB<i>.</i></span>
+    </div>
+  </section>
+</main>
+
+<main id="project" aria-live="polite"></main>
+
+<footer><div class="wrap"><span class="mono">© 2026 Büşra Bektaş</span><span class="mono">BB. — Büşra Bektaş, Mimar</span></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Görsel">
+  <img id="lbImg" alt="">
+  <span class="cap mono" id="lbCap"></span>
+  <button class="x" id="lbX" aria-label="Kapat">Kapat ✕</button>
+  <button class="pv" id="lbP" aria-label="Önceki">←</button>
+  <button class="nx" id="lbN" aria-label="Sonraki">→</button>
+</div>
+
+<script>
+const P=[
+ {id:'the-harvest',pre:'the',name:'HARVEST',type:'Konut',sk:'sk-harvest',cover:'harvest-render-2',
+  k:[['Proje tipi','Akademi Projesi (Proje 1)'],['Alan','10.600 m²'],['Yıl','2022'],['Konum','Bursa, Türkiye'],['Programlar','AutoCAD · SketchUp · D5 · Photoshop']],
+  d:'Küçük bir aile için tasarlanan The Harvest, Bursa’nın yerel kimliğini çağdaş ve yalın bir mimari anlayışla yeniden yorumlayan bir konut projesidir. Tuğla yüzeyler ve siyah detaylar yapıya güçlü ve karakteristik bir ifade kazandırırken sıcak ve davetkâr bir atmosfer oluşturur. Çevredeki yoğun yeşil doku, malzeme ve renk seçimleriyle desteklenerek mimari ile doğal çevre arasında dengeli bir ilişki kurulmuştur.',
+  g:[['harvest-render','Perspektif',1],['harvest-aerial','Vaziyet planı'],['harvest-sketches','Konsept eskizleri'],['harvest-sketch-axo','Aksonometri',1]],pl:[6,7,8,9]},
+ {id:'k-entropy',pre:'',name:'K-ENTROPY',type:'Tematik Öğrenci Köyü',sk:'sk-kentropy',cover:'kentropy-axo',
+  k:[['Proje tipi','Akademi Projesi (Proje 5)'],['Alan','40.407 m²'],['Yıl','2024'],['Konum','Edirne, Türkiye'],['Programlar','AutoCAD · SketchUp · D5 · Photoshop']],
+  d:'Edirne’de kurgulanan K-ENTROPY, öğrenci yaşamını tematik birimler etrafında örgütleyen bir öğrenci köyü önerisidir. Parçalı kütleler, avlular ve su kenarıyla ilişkilenen açık alanlar; ortak yaşamı ve sosyal etkileşimi destekleyen bir yerleşim dokusu oluşturur.',
+  g:[['kentropy-render','Perspektif'],['kentropy-render-2','Perspektif'],['kentropy-axo','Paralel projeksiyon',1]],pl:[10,11,12,13]},
+ {id:'the-urbancore',pre:'the',name:'URBANCORE',type:'Alışveriş Merkezi',sk:'sk-urbancore',cover:'urbancore-render',
+  k:[['Proje tipi','Akademi Projesi (Proje 6)'],['Alan','51.270 m²'],['Yıl','2025'],['Konum','Edirne, Türkiye'],['Programlar','AutoCAD · SketchUp · D5 · Photoshop']],
+  d:'Gelenekten Geleceğe Alışveriş: geleneksel Türk çarşı kültürünü çağdaş bir alışveriş merkezi anlayışıyla yeniden yorumlayan bir proje. Tasarım, alışverişin ötesinde insanların bir araya geldiği bir yaşam alanı hedefler; çarşıların sokak ve avlu ilişkileri, parçalı kütle organizasyonu ve açık alan düzenlemeleriyle yeniden ele alınmıştır.',
+  g:[['urbancore-render','Perspektif',1]],pl:[14,15,16,17]},
+ {id:'econest',pre:'',name:'ECONEST',type:'Uygulama Projesi',sk:'sk-econest',cover:'econest-model-2',
+  k:[['Proje tipi','Akademi Projesi (Proje 3)'],['Alan','5.850 m²'],['Yıl','2024'],['Konum','Edirne, Türkiye'],['Programlar','AutoCAD']],
+  d:'ECONEST, çok katlı bir konut yapısı üzerinden geliştirilen uygulama projesidir. Kat planları, sistem kesitleri, cephe ve malzeme detaylarıyla tasarımın yapıya dönüşme sürecini teknik düzeyde ele alır.',
+  g:[['econest-model-2','Model',1],['econest-model','Model']],pl:[18,19,20,21]},
+ {id:'teknopix',pre:'',name:'TEKNOPIX',type:'Teknopark Tasarımı',sk:'sk-teknopix',cover:'teknopix-hero',
+  k:[['Proje tipi','Akademi Projesi (Diploma Projesi)'],['Alan','230.500 m²'],['Yıl','2025'],['Konum','Edirne, Türkiye'],['Programlar','AutoCAD · SketchUp · D5 · Photoshop']],
+  d:'Edirne’nin tarihsel ve kültürel dokusunu dijital çağın üretim anlayışıyla buluşturan TEKNOPIX, piksel ve grid sisteminden ilham alan bir teknopark tasarımıdır. Kentsel dokunun parçalı yapısı kütle organizasyonuna ve cepheye yansıtılarak teknoloji, araştırma ve üretim odaklı bir mekânsal kurgu oluşturulmuştur. Yapı, değişen kullanıcı ihtiyaçlarına uyum sağlayan dinamik ve bütüncül bir çalışma ortamı sunar.',
+  g:[['teknopix-aerial','Kuşbakışı',1],['teknopix-corridor','Model'],['teknopix-diagram','Kütle diyagramı']],pl:[22,23,24,25]}
+];
+const AI=[['ai-1','Dağ manzarasında organik çatılı yapı'],['ai-2','Buğday tarlasında kırsal konut'],['ai-3','Orman içinde nehir kenarı ahşap pavyon'],['ai-4','Kent dokusunda cam açıklıklı cephe']];
+const img=n=>'img/'+n+'.jpg', pad=n=>String(n).padStart(2,'0');
+const title=p=>(p.pre?`<small>${p.pre} </small>`:'')+p.name;
+
+// project index
+document.getElementById('pgrid').innerHTML=P.map((p,i)=>`
+ <a class="pcard reveal" href="#${p.id}" style="transition-delay:${i*70}ms">
+  <span class="mono no">${pad(i+1)}</span>
+  <div class="frame"><img src="${img(p.sk)}" alt="" loading="lazy"><img class="r" src="${img(p.cover)}" alt="${p.pre} ${p.name} görseli" loading="lazy"></div>
+  <h3>${title(p)}</h3><p>${p.type}</p><span class="mono meta">${p.k[2][1]} · ${p.k[3][1].split(',')[0]}</span>
+ </a>`).join('');
+
+// lightbox
+let LB=[],li=0;
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+function openLB(list,i){LB=list;li=i;showLB();lb.classList.add('open');document.getElementById('lbX').focus()}
+function showLB(){lbImg.src=LB[li][0];lbImg.alt=LB[li][1];lbCap.textContent=LB[li][1]+'  ·  '+(li+1)+' / '+LB.length}
+function closeLB(){lb.classList.remove('open')}
+document.getElementById('lbX').onclick=closeLB;
+document.getElementById('lbP').onclick=()=>{li=(li-1+LB.length)%LB.length;showLB()};
+document.getElementById('lbN').onclick=()=>{li=(li+1)%LB.length;showLB()};
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')document.getElementById('lbN').click();if(e.key==='ArrowLeft')document.getElementById('lbP').click()});
+function bindZoom(root,sel,list){root.querySelectorAll(sel).forEach((f,i)=>{f.tabIndex=0;f.onclick=()=>openLB(list,i);f.onkeydown=e=>{if(e.key==='Enter')openLB(list,i)}})}
+
+// AI grid
+const aig=document.getElementById('aigrid');
+aig.innerHTML=AI.map(a=>`<figure class="reveal"><img src="${img(a[0])}" alt="${a[1]}" loading="lazy"></figure>`).join('');
+bindZoom(aig,'figure',AI.map(a=>[img(a[0]),a[1]]));
+
+// project view
+const proj=document.getElementById('project');
+function renderProject(i){
+ const p=P[i],prev=P[(i-1+P.length)%P.length],next=P[(i+1)%P.length];
+ proj.innerHTML=`
+  <img class="p-hero" src="${img(p.cover)}" alt="${p.pre} ${p.name}">
+  <div class="wrap">
+   <a class="mono back" href="#projeler" data-home>← Tüm projeler</a>
+   <div class="p-top">
+    <div><span class="mono tri">${pad(i+1)} / ${pad(P.length)}</span><h1 style="margin-top:14px">${title(p)}</h1><p class="sub">${p.type}</p><p class="desc">${p.d}</p></div>
+    <div class="kunye">${p.k.map(k=>`<div class="k"><span>${k[0]}</span><span>${k[1]}</span></div>`).join('')}</div>
+   </div>
+   <div class="gal">${p.g.map(g=>`<figure class="${g[2]?'wide':''}"><img src="${img(g[0])}" alt="${g[1]}" loading="lazy"></figure>`).join('')}</div>
+   <div class="plates-h"><h3>Paftalar</h3><span class="mono">${p.pl.length} sayfa · büyütmek için tıklayın</span></div>
+   <div class="plates">${p.pl.map(n=>`<figure><img src="img/plate-${pad(n)}.jpg" alt="Pafta" loading="lazy"></figure>`).join('')}</div>
+   <nav class="p-nav">
+    <a href="#${prev.id}"><span class="mono">← Önceki</span><b>${title(prev)}</b></a>
+    <a href="#${next.id}"><span class="mono">Sonraki →</span><b>${title(next)}</b></a>
+   </nav>
+  </div>`;
+ bindZoom(proj.querySelector('.gal'),'figure',p.g.map(g=>[img(g[0]),g[1]]));
+ bindZoom(proj.querySelector('.plates'),'figure',p.pl.map((n,k)=>['img/plate-'+pad(n)+'.jpg',`${p.pre} ${p.name} — pafta ${k+1}`]));
+ document.title=`${p.pre?p.pre+' ':''}${p.name} — Büşra Bektaş`;
+}
+let lastSection=null;
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ const i=P.findIndex(p=>p.id===h);
+ if(i>=0){document.body.classList.add('pview');renderProject(i);scrollTo(0,0);hdr.classList.add('solid')}
+ else{
+  const was=document.body.classList.contains('pview');
+  document.body.classList.remove('pview');document.title='Büşra Bektaş — Mimar';
+  const el=h&&document.getElementById(h);
+  if(el){requestAnimationFrame(()=>el.scrollIntoView({behavior:was?'auto':'smooth'}))}else if(was)scrollTo(0,0);
+  onScroll();
+ }
+}
+addEventListener('hashchange',route);
+
+// header + menu
+const hdr=document.getElementById('hdr'),menu=document.getElementById('menu'),mb=document.getElementById('menuBtn');
+function onScroll(){hdr.classList.toggle('solid',scrollY>40||document.body.classList.contains('pview'))}
+addEventListener('scroll',onScroll,{passive:true});
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+// clicking a home link while already on that hash still scrolls
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-home]');if(!a)return;const h=a.getAttribute('href').slice(1);if(location.hash.slice(1)===h){e.preventDefault();route()}});
+
+// reveal
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+
+onScroll();route();
+</script>
+</body>
+</html>
